@@ -1,2 +1,2 @@
-This is the main project.
 Remote update from GitHub
+Local feature update
